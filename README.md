@@ -26,9 +26,7 @@ I'm Patrick, the person behind **[Karnes Development](https://karnes-development
 <img src="assets/divider.svg" alt="" />
 </p>
 
-<p align="center">
 <img src="assets/cmd-stack.svg" alt="$ ls ./stack" />
-</p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=rust,tauri,py,qt,c,cpp,php,laravel,godot,linux&theme=dark" alt="Stack" />
@@ -38,9 +36,7 @@ I'm Patrick, the person behind **[Karnes Development](https://karnes-development
 <img src="assets/divider.svg" alt="" />
 </p>
 
-<p align="center">
 <img src="assets/cmd-stats.svg" alt="$ git log --stats" />
-</p>
 
 <p align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=KarnesTH&show_icons=true&hide_rank=true&hide_border=true&border_radius=8&bg_color=0c0a11&title_color=b210f2&icon_color=b210f2&text_color=e6edf3" alt="GitHub stats" />
@@ -51,7 +47,7 @@ I'm Patrick, the person behind **[Karnes Development](https://karnes-development
 <img src="https://streak-stats.demolab.com/?user=KarnesTH&hide_border=true&border_radius=8&background=0c0a11&ring=b210f2&fire=b210f2&currStreakLabel=b210f2&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" alt="Streak" />
 </p>
 
-<p align="center">
+<p>
 <img src="assets/cmd-exit.svg" alt="$ exit" />
 </p>
 
