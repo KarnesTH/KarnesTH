@@ -1,32 +1,60 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&color=B210F2&center=true&vCenter=true&width=600&lines=Hi,+I'm+Patrick;Rust+%26+Python+developer;Local-first+software,+no+cloud+required" alt="Typing intro" />
-</div>
+<p align="center">
+<img src="assets/header.svg" alt="karnes@dev: ./hello" width="100%" />
+</p>
 
-I'm Patrick, the person behind **[Karnes Development](https://karnes-development.de)**. I build software that runs on your own machine: no account, no cloud, no tracking. Your data stays where it belongs.
+<p align="center">
+<img src="assets/divider.svg" alt="" />
+</p>
 
-Most of my code is written in **Rust**, a good part in **Python**, and every now and then I pick up something completely different just to understand how it works under the hood.
+<img src="assets/cmd-whoami.svg" alt="$ whoami" />
 
-During the week I keep industrial machines running, so most of my programming happens on weekends. That's probably why my tools tend to be small and focused: they usually start with a problem I actually had.
+I'm Patrick, the person behind **[Karnes Development](https://karnes-development.de)**. I like building things that run on your own machine and simply work, without accounts, cloud or tracking.
 
-### What matters to me
+<img src="assets/cmd-interests.svg" alt="$ cat interests.md" />
 
-- **Local-first.** If it doesn't need a server, it doesn't get one.
-- **Secure by default.** Good defaults for people who don't want to think about security.
-- **Readable code.** Clear structure instead of layers nobody understands anymore.
+<p align="center">
+<img src="assets/card-rust.svg" alt="01 rust" width="49%" />
+<img src="assets/card-security.svg" alt="02 security" width="49%" />
+</p>
 
-<h3 align="center">Stack</h3>
+<p align="center">
+<img src="assets/card-servers.svg" alt="03 game servers" width="49%" />
+<img src="assets/card-toolkit.svg" alt="04 own toolkit" width="49%" />
+</p>
+
+<p align="center">
+<img src="assets/divider.svg" alt="" />
+</p>
+
+<p align="center">
+<img src="assets/cmd-stack.svg" alt="$ ls ./stack" />
+</p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=rust,tauri,py,qt,c,cpp,php,laravel,godot,linux&theme=dark" alt="Stack" />
 </p>
 
-<h3 align="center">Activity</h3>
-
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KarnesTH&show_icons=true&hide_rank=true&hide_border=true&bg_color=0c0a11&title_color=b210f2&icon_color=b210f2&text_color=e6e6e6" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarnesTH&layout=compact&hide_border=true&bg_color=0c0a11&title_color=b210f2&text_color=e6e6e6" alt="Top languages" />
+<img src="assets/divider.svg" alt="" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=KarnesTH&hide_border=true&background=0c0a11&ring=b210f2&fire=b210f2&currStreakLabel=b210f2&sideLabels=e6e6e6&currStreakNum=e6e6e6&sideNums=e6e6e6&dates=8b8b99" alt="Streak" />
+<img src="assets/cmd-stats.svg" alt="$ git log --stats" />
 </p>
+
+<p align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=KarnesTH&show_icons=true&hide_rank=true&hide_border=true&border_radius=8&bg_color=0c0a11&title_color=b210f2&icon_color=b210f2&text_color=e6edf3" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarnesTH&layout=compact&hide_border=true&border_radius=8&bg_color=0c0a11&title_color=b210f2&text_color=e6edf3" alt="Top languages" />
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=KarnesTH&hide_border=true&border_radius=8&background=0c0a11&ring=b210f2&fire=b210f2&currStreakLabel=b210f2&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" alt="Streak" />
+</p>
+
+<p align="center">
+<img src="assets/cmd-exit.svg" alt="$ exit" />
+<br />
+<a href="https://karnes-development.de">karnes-development.de</a>
+</p>
+
+<img src="assets/footer.svg" alt="" width="100%" />
