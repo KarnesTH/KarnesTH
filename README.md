@@ -8,12 +8,12 @@
 
 <img src="assets/cmd-whoami.svg" alt="$ whoami" />
 
-I'm Patrick, the person behind **[Karnes Development](https://karnes-development.de)**. I like building things that run on your own machine and simply work, without accounts, cloud or tracking.
+I'm Patrick, a full-stack web and software developer and the person behind **[Karnes Development](https://karnes-development.de)**. I like building things that run on your own machine and simply work, without accounts, cloud or tracking.
 
 <img src="assets/cmd-interests.svg" alt="$ cat interests.md" />
 
 <p align="center">
-<img src="assets/card-rust.svg" alt="01 rust" width="49%" />
+<img src="assets/card-fullstack.svg" alt="01 full stack" width="49%" />
 <img src="assets/card-security.svg" alt="02 security" width="49%" />
 </p>
 
@@ -29,7 +29,15 @@ I'm Patrick, the person behind **[Karnes Development](https://karnes-development
 <img src="assets/cmd-stack.svg" alt="$ ls ./stack" />
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=rust,tauri,py,qt,c,cpp,php,laravel,godot,linux&theme=dark" alt="Stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,react,nextjs,astro,php,laravel,django&theme=dark" alt="Web" />
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=rust,tauri,py,qt,c,cpp,cs,go,linux&theme=dark" alt="Software" />
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=godot,unity,lua&theme=dark" alt="Games" />
 </p>
 
 <p align="center">

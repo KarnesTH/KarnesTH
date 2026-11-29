@@ -30,5 +30,5 @@
              values="1;0"/>
   </rect>
 
-  <text x="28" y="158" class="m" font-size="14" fill="#8b949e" opacity="0">Rust &amp; Python developer · local-first software, no cloud required<animate attributeName="opacity" begin="2.3s" dur="0.6s" fill="freeze" values="0;1"/></text>
+  <text x="28" y="158" class="m" font-size="14" fill="#8b949e" opacity="0">Full-stack web &amp; software developer · local-first software, no cloud required<animate attributeName="opacity" begin="2.3s" dur="0.6s" fill="freeze" values="0;1"/></text>
 </svg>

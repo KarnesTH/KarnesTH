@@ -2,7 +2,7 @@
   <rect x="0.5" y="0.5" width="419" height="115" rx="8" fill="#0c0a11" stroke="#2a2433"/>
   <text x="20" y="36" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#b210f2">03 · game servers</text>
   <text font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">
-    <tspan x="20" y="66">I run my own servers, so I write the tools</tspan>
-    <tspan x="20" y="88">I'm missing. Mostly around DayZ.</tspan>
+    <tspan x="20" y="66">I run my own servers and write what I'm missing:</tspan>
+    <tspan x="20" y="88">DayZ tools and FiveM resources in Lua.</tspan>
   </text>
 </svg>
