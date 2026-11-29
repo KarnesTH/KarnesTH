@@ -16,15 +16,19 @@ During the week I keep industrial machines running, so most of my programming ha
 
 ### Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,tauri,py,qt,c,cpp,php,laravel,godot,linux&theme=dark" alt="Stack" />
-</p>
+<div align="center">
+    <p>
+        <img src="https://skillicons.dev/icons?         i=rust,tauri,py,qt,c,cpp,php,laravel,godot,linux&theme=dark" alt="Stack" />
+    </p>
+</div>
 
 ### Activity
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KarnesTH&show_icons=true&hide_rank=true&hide_border=true&bg_color=0c0a11&title_color=b210f2&icon_color=b210f2&text_color=e6e6e6" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarnesTH&layout=compact&hide_border=true&bg_color=0c0a11&title_color=b210f2&text_color=e6e6e6" alt="Top languages" />
-</p>
+<div align="center">
+    <p>
+      <img height="165" src="https://github-readme-stats.vercel.app/api?username=KarnesTH&show_icons=true&hide_rank=true&hide_border=true&bg_color=0c0a11&title_color=b210f2&icon_color=b210f2&text_color=e6e6e6" alt="GitHub stats" />
+      <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarnesTH&layout=compact&hide_border=true&bg_color=0c0a11&title_color=b210f2&text_color=e6e6e6" alt="Top languages" />
+    </p>
 
-<img src="https://streak-stats.demolab.com/?user=KarnesTH&hide_border=true&background=0c0a11&ring=b210f2&fire=b210f2&currStreakLabel=b210f2&sideLabels=e6e6e6&currStreakNum=e6e6e6&sideNums=e6e6e6&dates=8b8b99" alt="Streak" />
+    <img src="https://streak-stats.demolab.com/?user=KarnesTH&hide_border=true&background=0c0a11&ring=b210f2&fire=b210f2&currStreakLabel=b210f2&sideLabels=e6e6e6&currStreakNum=e6e6e6&sideNums=e6e6e6&dates=8b8b99" alt="Streak" />
+</div>
