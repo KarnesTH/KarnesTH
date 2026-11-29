@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="30" viewBox="0 0 160 30">
+  <text xml:space="preserve" x="2" y="20" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" textLength="153" lengthAdjust="spacingAndGlyphs"><tspan fill="#b210f2">$</tspan><tspan fill="#8b949e"> git log --stats</tspan></text>
+</svg>
