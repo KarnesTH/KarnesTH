@@ -57,4 +57,6 @@ I'm Patrick, the person behind **[Karnes Development](https://karnes-development
 <a href="https://karnes-development.de">karnes-development.de</a>
 </p>
 
-<img src="assets/footer.svg" alt="" width="100%" />
+<a href="https://karnes-development.de">
+<img src="assets/footer.svg" alt="karnes@dev: exit" width="100%" />
+</a>
